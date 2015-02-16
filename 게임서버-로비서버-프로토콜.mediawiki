@@ -9,7 +9,7 @@
 # 게임이 끝났을 경우
 
 == 패킷 교환 ==
-* [링크 (https://www.websequencediagrams.com)]에서 Diagram Sequence 수정 가능
+* [[링크|https://www.websequencediagrams.com]]에서 Diagram Sequence 수정 가능
 
 # 방 만들기
 [[http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUg67CpIOunjOuTpOq4sAoK66Gc67mE7ISc67KEIC0-KyDqsozsngAJCDoAJAvslrTspJgKCgAUDS0tPi0gADcNACYNl4jsnYw&s=mscgen.png]]
