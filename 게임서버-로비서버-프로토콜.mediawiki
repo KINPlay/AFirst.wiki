@@ -15,4 +15,4 @@
 
 === 하이 ===
 
-[[.#하이|displayed text]]
+[[/#하이|displayed text]]
