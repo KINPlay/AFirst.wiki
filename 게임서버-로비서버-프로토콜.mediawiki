@@ -20,4 +20,12 @@
  게임서버 -->- 로비서버 : 방 만들었음
 
 === 플레이어가 방 들어가기 ===
+[[http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUg7ZSM66CI7J207Ja06rCAIOuwqSDrk6QACAbquLAKCuuhnOu5hOyEnOuyhCAtPisg6rKM7J4ACQg6ACUdhOuLpFxuAFgM7ZWc7YWMIOuEiOyXkOqyjCAo7JWU7Zi4KeudvOqzoCDrp5DtlZgABgftlbTrhqjri6QhCgoKYWx0AIEdEeygle2Zle2VnCAAQAbrpbwAOgiptAogICAAgR8OLS0-IACBQg0AgSwS7KCc64yA66GcAIF_B-yZlOuLpAplbHNlIOyemOuqu-uQAEQqLQBOIQA8F5aIAHEFbmQ&s=mscgen.png]]
 
+ title 플레이어가 방 들어가기
+ 로비서버 ->+ 게임서버 : 플레이어가 방 들어간다\n플레이어한테 너에게 (암호)라고 말하라고 해놨다!
+ alt 플레이어가 정확한 암호를 말하면
+     게임서버 --> 로비서버 : 플레이어가 제대로 들어왔다
+ else 잘못된 암호를 말하면
+     게임서버 -->- 로비서버 : 플레이어가 잘못된 암호를 말했다
+ end
