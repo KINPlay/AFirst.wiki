@@ -11,3 +11,5 @@
 == 패킷 교환 ==
 # [링크(http://argouml.tigris.org/)]에서 ArgoUML를 설치한다.
 # 아래 UML를 다운받아서 확인한다.
+
+[[File:http://www.websequencediagrams.com/cgi-bin/cdraw?lz=dGl0bGUg67CpIOunjOuTpOq4sAoK66Gc67mE7ISc67KEIC0-KyDqsozsngAJCDoAJAvslrTspJgKCgAUDS0tPi0gADcNACYNl4jsnYw&s=mscgen]]
