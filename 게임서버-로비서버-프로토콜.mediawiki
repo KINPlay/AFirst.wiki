@@ -15,4 +15,4 @@
 
 === 하이 ===
 
-[[게임서버-로비서버-프로토콜#하이|displayed text]]
+[[.#하이|displayed text]]
